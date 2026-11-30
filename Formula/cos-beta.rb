@@ -1,13 +1,13 @@
 class CosBeta < Formula
   desc "Beta builds of the Cosine CLI"
   homepage "https://cosine.sh/cli"
-  version "2.0.33"
+  version "2.0.34"
   license "Apache 2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://software.cosine.sh/cli/release/2.0.33/cos-darwin-arm64.zip"
-      sha256 "b322910a513930afef87f8b3e65c67932b3e473e80768d1cf5ea8d5caf09a111"
+      url "https://software.cosine.sh/cli/release/2.0.34/cos-darwin-arm64.zip"
+      sha256 "aded037f3e773437e2aea7b61d80e44c652f6c35af5eedc308938c0adae354f8"
       def install
         bin.install "cos" => "cos-beta"
         (prefix/"Resources").install "Cosine Computer Use.app"
@@ -17,15 +17,15 @@ class CosBeta < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://software.cosine.sh/cli/release/2.0.33/cos-linux-amd64-glibc2.35.zip"
-      sha256 "325e457191b463b2d28df96d526728ee73eab1d2561b19d41f6b13338696ad74"
+      url "https://software.cosine.sh/cli/release/2.0.34/cos-linux-amd64-glibc2.35.zip"
+      sha256 "1dd051abd23477c42a3afed14400b4fcbd908d5a15e0e33d5c4ed066daf704e8"
       def install
         bin.install "cos" => "cos-beta"
       end
     end
     if Hardware::CPU.arm?
-      url "https://software.cosine.sh/cli/release/2.0.33/cos-linux-arm64.zip"
-      sha256 "1c7769b05c73e2e729850ab8a26c7f9576e7c6d8b4609a5306578b725452881c"
+      url "https://software.cosine.sh/cli/release/2.0.34/cos-linux-arm64.zip"
+      sha256 "b297896dcd35157a5b19a4e349e990da4d897946975184670587173abc37dce8"
       def install
         bin.install "cos" => "cos-beta"
       end

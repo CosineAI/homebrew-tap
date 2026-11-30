@@ -4,12 +4,12 @@
 class Cos2 < Formula
   desc "Nightly builds of the Cosine CLI"
   homepage "https://cosine.sh/cli"
-  version "nightly-1535"
+  version "nightly-1536"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://software.cosine.sh/cli/nightly/nightly-1535/cos-darwin-arm64.zip"
-      sha256 "da1d0bd502e8a213e73650e9604596d13d5a7b0d35f5557ba959f944e1bb65ea"
+      url "https://software.cosine.sh/cli/nightly/nightly-1536/cos-darwin-arm64.zip"
+      sha256 "fd187bceb664f5ae978635212f997ab3c3a0e8f4708a0d5acfefbffc8643bc1c"
       def install
         bin.install "cos" => "cos2"
         (prefix/"Resources").install "Cosine Computer Use Staging.app"
@@ -19,15 +19,15 @@ class Cos2 < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://software.cosine.sh/cli/nightly/nightly-1535/cos-linux-amd64-glibc2.35.zip"
-      sha256 "a507d5516f16862f1b10a352961bc5579db2d43c705815fc45669bd34233e592"
+      url "https://software.cosine.sh/cli/nightly/nightly-1536/cos-linux-amd64-glibc2.35.zip"
+      sha256 "1ed961785614b8102a728aad7f822b0782af23e1e5ac50fbd90216a27cc42cf9"
       def install
         bin.install "cos" => "cos2"
       end
     end
     if Hardware::CPU.arm?
-      url "https://software.cosine.sh/cli/nightly/nightly-1535/cos-linux-arm64.zip"
-      sha256 "0a7eafece01905f7113e477c64b00a1f358c5fd4249e13a6dd4c5e2a6300d231"
+      url "https://software.cosine.sh/cli/nightly/nightly-1536/cos-linux-arm64.zip"
+      sha256 "b0fd1cf26c77eeeee3badaf286fcf2d8dfb8b819fb2eb8d6990006a7a60a93af"
       def install
         bin.install "cos" => "cos2"
       end

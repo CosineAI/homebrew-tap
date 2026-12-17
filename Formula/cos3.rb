@@ -9,23 +9,23 @@ class Cos3 < Formula
 
   on_macos do
     on_arm do
-      url "https://software.cosine.sh/cos3/release/v3.0.0-beta.15/cos3_v3.0.0-beta.15_darwin_arm64.tar.gz"
-      sha256 "bf6184e5758efd990e2478855f649f298223ee239051c17d039163a0a24991c2"
+      url "https://software.cosine.sh/cos3/release/v3.0.0-beta.16/cos3_v3.0.0-beta.16_darwin_arm64.tar.gz"
+      sha256 "5c9aa316fc83e8310086322b7bac74f849fb098b8ae55b6c042635cea24410d4"
     end
     on_intel do
-      url "https://software.cosine.sh/cos3/release/v3.0.0-beta.15/cos3_v3.0.0-beta.15_darwin_amd64.tar.gz"
-      sha256 "cbe7ea56c651d51567393accf4503d450d12818bae495a4893fde901c4a90f29"
+      url "https://software.cosine.sh/cos3/release/v3.0.0-beta.16/cos3_v3.0.0-beta.16_darwin_amd64.tar.gz"
+      sha256 "fcd6816dfb2c846696b139ce49f3468020e933b076efa28577eaa4b5bff7d422"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://software.cosine.sh/cos3/release/v3.0.0-beta.15/cos3_v3.0.0-beta.15_linux_arm64.tar.gz"
-      sha256 "475e08a09c1aa3695057b6cf25fe4c16a1660c6b0db82c5a9bb1258349963595"
+      url "https://software.cosine.sh/cos3/release/v3.0.0-beta.16/cos3_v3.0.0-beta.16_linux_arm64.tar.gz"
+      sha256 "e5829f66a26008e56c8775a9e4b90380eb6359e1b4a698d66f25af76e155332b"
     end
     on_intel do
-      url "https://software.cosine.sh/cos3/release/v3.0.0-beta.15/cos3_v3.0.0-beta.15_linux_amd64.tar.gz"
-      sha256 "4b016419e9e03bd6333df1157bbfb8218640018b5a43471c751b109ffa4cdc91"
+      url "https://software.cosine.sh/cos3/release/v3.0.0-beta.16/cos3_v3.0.0-beta.16_linux_amd64.tar.gz"
+      sha256 "d400fa6b6434e35e3af1f5e7c3279e4818260c23b7f0d3c71f3b8eb22655dc04"
     end
   end
 
